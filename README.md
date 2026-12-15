@@ -1,2 +1,2 @@
 # CakraAsk
-cakraask intergrated academic discussion platform
+cakraask integrated academic discussion platform
